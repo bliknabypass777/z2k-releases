@@ -1,7 +1,7 @@
 {
-  "Version": "2.7.5",
-  "Url": "https://github.com/bliknabypass777/z2k-releases/releases/download/v2.7.5/Z2K_FPS.exe",
-  "Sha256": "d1b069e9a6444086a40f8ae7060705e7034f95f8428ea06428493595f8b7d27f",
-  "Notes": "",
-  "Signature": "rumLwTEH2iCnK3rDB2hsheP8+S6n1npOPkiuzSDRcAcOA9DpfSTIvJSnw441s/cq+LJBFzEkU29GmC+wLYo1+w=="
+  "Version": "2.7.6",
+  "Url": "https://github.com/bliknabypass777/z2k-releases/releases/download/v2.7.6/Z2K_FPS.exe",
+  "Sha256": "539644ace028a213f08a4cf9f338dad8e0f4dc2a25ce8972e6359cde10cc320a",
+  "Notes": "Animowane ikony zakładek (podskok lub obrót po najechaniu); Oddychająca poświata, pulsujące kropki statusu, ruchomy gradient za szkłem i światło pod kursorem; Pyłki odsuwają się od myszki; Nowy przełącznik „Animacje interfejsu” w ustawieniach; Nowy ekran startowy z rysowanym obrysem logo; Nowy kursor",
+  "Signature": "WRIbWb3mn9LJEvkGRqBUkk1ltAds0AE90t9Tx/mN2ul2HC+ZURfJqaZkSYCUfDU90IiVgzyzWOFyJOaRWi+XuQ=="
 }
