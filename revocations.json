@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "UpdatedAtUnix": 1796567640,
+  "UpdatedAtUnix": 1796567980,
   "Revoked": [
     "7daeefc4-6a89-11c4-c7e7-e489e2caf848",
     "28f0a166-dbf8-4cc6-bbd5-1c5edb162dab",
@@ -11,7 +11,9 @@
     "429337b1-a4d8-f0e6-33e8-d60300b9e26d",
     "d2ad84b0-d120-ba99-364b-30be3577c6f2",
     "6e685f1b-a76a-3c2d-8c21-064866055dc1",
-    "788b3c93-e8da-3765-07fd-faddb4500dab"
+    "788b3c93-e8da-3765-07fd-faddb4500dab",
+    "b06336e7-8141-1926-92f6-2072b926bf7c",
+    "018db7f3-f6ca-2c68-c721-d40e84939eea"
   ],
-  "Signature": "/cL7IpMM8mpdVAj7pizPEIVRxvYpQAysKvBqIO7MImjENL4wb89wRsgHoVjzvrbnScEszvcoumD3wXboR524ag=="
+  "Signature": "Nl4Z1Kr/ndjZDn49vbjojd9RZSKM6suzrUKxO95P34TMJ4vjGwowjWFeYVAwHkJFKDYQPeWsmgGO9wopY6r9Ow=="
 }
