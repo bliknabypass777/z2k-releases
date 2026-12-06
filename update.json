@@ -1,7 +1,7 @@
 {
-  "Version": "2.7.1",
-  "Url": "https://github.com/bliknabypass777/z2k-releases/releases/download/v2.7.1/Z2K_FPS.exe",
-  "Sha256": "ee6d68b9bc5a55931b22c0c2cea383d293607618610770b8ad78332344f818c4",
-  "Notes": "test",
-  "Signature": "K/Dud1621Li98xy8LYz149XFnHjxDnLMItVwOhmlcJ2aXjnQx06rtrmErS2V62fxYVMvPhsC1F6mcOy12wIgbA=="
+  "Version": "2.7.2",
+  "Url": "https://github.com/bliknabypass777/z2k-releases/releases/download/v2.7.2/Z2K_FPS.exe",
+  "Sha256": "7c3cf27e19f6ecd08dd10a0357f1343b43e5b5e69b2ab14e395cf62b74f7e9dd",
+  "Notes": "fix updatu",
+  "Signature": "II3WHT8nhStnYbpH18z2grM7zN7Dx4wSRMgmaQ1K1EZrNQvp4ZdUYnnIuX68xf6igEzBzwKzzerk10mZ0Xu/XQ=="
 }
